@@ -137,26 +137,39 @@ const PORTFOLIO = {
     // ----------------------------------------------------------
     experience: [
         {
-            role: "Software Developer Intern",
-            company: "Hudson Advisors L.P.",
-            location: "New York, USA",
-            date: "May 2025 — Aug 2025",
-            description: `Built a Tax Compliance Tracker using .NET and Blazor UI, enabling 
-                efficient management of compliance deliverables. Integrated Power BI dashboards 
-                within the CRM to deliver real-time visibility.`,
-            tech: [".NET", "Blazor", "Power BI", "CRM"],
+            role: "Software Developer",
+            company: "Easley-Dunn Productions, Inc.",
+            location: "San Jose, USA",
+            date: "Feb 2026 — Present",
+            description: `Engineered a multi-screen SwiftUI app with full auth flow, camera
+                integration, and live settlement tracking, reducing bill splitting time from
+                5 minutes of manual entry to under 30 seconds per receipt. Integrated Supabase
+                Realtime subscriptions into SwiftUI views, keeping friend balances and
+                settlement states in sync across devices instantly, with offline read support
+                via SwiftData local caching.`,
+            tech: ["Swift", "SwiftUI", "Supabase", "SwiftData", "Realtime"],
         },
         {
             role: "Student Developer (Mobile)",
             company: "University of Southern California",
             location: "Los Angeles, USA",
             date: "May 2024 — Dec 2025",
-            description: `Architected a native iOS dashboard using SwiftUI and MVVM for 
-                integration health and system metrics. Built a log tracking module with 
-                Combine & URLSession, reducing issue resolution time by 40%. Deployed on 
-                AWS (EC2, S3, CloudFront) with 99.9% uptime, and optimized legacy systems 
+            description: `Architected a native iOS dashboard using SwiftUI and MVVM for
+                integration health and system metrics. Built a log tracking module with
+                Combine & URLSession, reducing issue resolution time by 40%. Deployed on
+                AWS (EC2, S3, CloudFront) with 99.9% uptime, and optimized legacy systems
                 to boost overall performance by 25%.`,
             tech: ["Swift", "SwiftUI", "MVVM", "Combine", "AWS", "Python"],
+        },
+        {
+            role: "Software Developer Intern",
+            company: "Hudson Advisors L.P.",
+            location: "New York, USA",
+            date: "May 2025 — Aug 2025",
+            description: `Built a Tax Compliance Tracker using .NET and Blazor UI, enabling
+                efficient management of compliance deliverables. Integrated Power BI dashboards
+                within the CRM to deliver real-time visibility.`,
+            tech: [".NET", "Blazor", "Power BI", "CRM"],
         },
         {
             role: "Software Engineering Intern",
@@ -210,6 +223,20 @@ const PORTFOLIO = {
             github: "https://github.com/mrhushabh/Interview-Assignment",
             appStore: "",  // leave empty to hide App Store button
             demo: "https://www.youtube.com/watch?v=qV8aeACZUmI",      // YouTube demo link (leave empty to hide)
+        },
+        {
+            type: "Receipt Splitting iOS App",
+            title: "BillIt",
+            description: `Scan a receipt, split it with friends, done. Uses on-device Apple
+                Vision to read the receipt, a Python/FastAPI service to pull out the items and
+                totals, and a Supabase/Postgres backend to keep everyone's balances in sync.`,
+            tech: ["Swift", "SwiftUI", "Vision", "Python", "FastAPI", "Supabase", "PostgreSQL"],
+            screenGradient: "linear-gradient(135deg, #ffd60a 0%, #ff9500 100%)",
+            previewBg: "linear-gradient(135deg, #2a2210 0%, #2e1e0e 100%)",
+            glowColor: "rgba(255, 214, 10, 0.3)",
+            screenIcon: "🧾",
+            github: "https://github.com/mrhushabh/billit",
+            demo: "https://l.gotourl.es/l/029f74b06ec234245a097a30a346bd09495c242f?notrack=1&u=13825524",
         },
         {
             type: "iOS + Web App",
